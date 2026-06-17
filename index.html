@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK Ultra Pro V2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<nav>
+  <h2>AK Portfolio</h2>
+
+  <div class="nav-right">
+    <button onclick="toggleMode()" class="mode-btn">🌙</button>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="glow"></div>
+
+  <h1>Hi, I'm <span>AK</span></h1>
+  <p id="typing"></p>
+
+  <div class="hero-btns">
+    <button onclick="scrollToSection('projects')">View Work</button>
+    <button class="outline" onclick="scrollToSection('contact')">Hire Me</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <h2>About Me</h2>
+  <p>
+    I design modern, animated and high-quality websites using HTML, CSS and JavaScript.
+    My focus is clean UI, fast performance and professional layouts.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">HTML5</div>
+    <div class="card">CSS3</div>
+    <div class="card">JavaScript</div>
+    <div class="card">Responsive UI</div>
+    <div class="card">Animations</div>
+    <div class="card">UI Design</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">Portfolio Site</div>
+    <div class="card">Business Landing Page</div>
+    <div class="card">Calculator App</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <h2>Contact Me</h2>
+
+  <div class="contact-box">
+    <p>📧 Email: <b>mudassargkambohg@gmail.com</b></p>
+    <p>📱 WhatsApp: <b>+92 322 7250284</b></p>
+  </div>
+
+  <div class="btn-group">
+
+    <a class="btn" href="mailto:mudassargkambohg@gmail.com?subject=Portfolio%20Hire&body=Hello%20AK%2C%20I%20want%20to%20hire%20you">
+      Send Email
+    </a>
+
+    <a class="btn whatsapp" href="https://wa.me/923227250284?text=Hello%20AK%2C%20I%20want%20to%20hire%20you">
+      WhatsApp
+    </a>
+
+  </div>
+</section>
+
+<footer>
+ <p>© 2026 Mudassar ALi Kamboh AK-47 Official Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
